@@ -1,4 +1,4 @@
 Welcome to the hip-camp wiki!
 
 # HipCamp Design Documents
-[Database Schema](/schema)
+[Database Schema](https://github.com/jonathanbridges/hip-camp/wiki/schema)
