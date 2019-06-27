@@ -21,13 +21,15 @@ updated_at | datetime | not null
 :--- |:---:|:---
 id | integer | not null, primary key
 host_id | integer | not null, indexed, foreign key
+location_id | integer | not null, indexed, foreign key
 name | string | not null, indexed, unique
 description | textarea | not null
 cost | integer | not null
 
 * `host_id` references `users`
 * index on `host_id`
-* index on `session_token, unique: true`
+* `location_id` references `locations`
+* index on `location_id`
 * index on `name, unique: true`
 
 ## `locations`
