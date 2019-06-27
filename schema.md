@@ -27,23 +27,11 @@ cost | integer | not null
 check_in | date | not null, default (current_date + 1)
 check_out | date | not null, default (current_date + 3)
 geolocation | ? | not null
-listing_preview_image_url | string | not null
 
 * `host_id` references `users`
 * index on `host_id`
 * index on `session_token, unique: true`
 * index on `name, unique: true`
-
-## `listing_images`
-
-| column name   | data type     |details|
-:--- |:---:|:---
-id | integer | not null, primary key
-listing_id | string | not null, indexed, foreign key
-image_url | string | not null
-
-* `listing_id` references `listings`
-* index on `listing_id`
 
 ## `reservations`
 
