@@ -30,6 +30,17 @@ cost | integer | not null
 * index on `session_token, unique: true`
 * index on `name, unique: true`
 
+## `locations`
+| column name   | data type     |details|
+:--- |:---:|:---
+id | integer | not null, primary key
+listing_id | integer | not null, indexed, foreign key
+lat | float | not null
+long | float | not null
+
+* `listing_id` references `listings`
+* index on `location_id`
+
 ## `reservations`
 
 | column name   | data type     |details|
