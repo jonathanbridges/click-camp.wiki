@@ -1,50 +1,59 @@
-```js
 {
   entities: {
     listings: {
       1: {
         id: 1,
-
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        hostId: 5,
+        name: "Just Handle Creek Farm",
+        description: "Pitch your tent in our private, spacious campground of meadows and forest...",
+        cost: 45,
+        checkIn: 2019-07-16,
+        checkOut: 2019-07-18,
+        geolocation: (-122.0574, 37.4192),
       },
       2: {
         id: 2,
-host_id, 
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        hostId: 16,
+        name: "Napa River View Walk-in",
+        description: "It's early Fall, so its a little coolish or warmish here at the Mare Island Preserve...",
+        cost: 55,
+        checkIn: 2019-07-16,
+        checkOut: 2019-07-18,
+        geolocation: (-102.0425, 36.3214),
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        hostId: 9,
+        name: "Vista History Garden Yurt",
+        description: "Fallat the Preserve means cool evenings and nights, yet likely warm and even hot days...",
+        cost: 125,
+        checkIn: 2019-07-16,
+        checkOut: 2019-07-18,
+        geolocation: (-111.5215, 38.6127),
       }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+        username: "outdoorsman92",
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      26: {
+        id: 26,
+        username: "ukelelelover",
       }
     },
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
+    reservations: {
+      1: {
+        camperId: 11,
+        listingId: 3,
+        checkIn: 2019-08-01,
+        checkOut: 2019-08-08
       },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
+      2: {
+        camperId: 26,
+        listingId: 1,
+        checkIn: 2019-07-28,
+        checkOut: 2019-08-01
       },
     }
   },
@@ -53,8 +62,7 @@ host_id,
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    reservationForm: ["Two nights minimum stay. Please select a new date range!"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 26 }
 }
-```
