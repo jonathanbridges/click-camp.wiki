@@ -24,9 +24,6 @@ host_id | integer | not null, indexed, foreign key
 name | string | not null, indexed, unique
 description | textarea | not null
 cost | integer | not null
-check_in | date | not null, default (current_date + 1)
-check_out | date | not null, default (current_date + 3)
-geolocation | ? | not null
 
 * `host_id` references `users`
 * index on `host_id`
