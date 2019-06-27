@@ -1,14 +1,16 @@
 ```js
 {
   entities: {
-    chirps: {
+    listings: {
       1: {
         id: 1,
+
         body: "bluebirds like blueberries",
         authorId: 11,
       },
       2: {
         id: 2,
+host_id, 
         body: "bluebirds also like blue potatoes",
         authorId: 25,
       },
