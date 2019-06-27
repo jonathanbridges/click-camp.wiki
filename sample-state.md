@@ -57,6 +57,18 @@
         checkOut: 2019-08-01
       },
     }
+    reviews: {
+      1: {
+        reviewerId: 32,
+        listingId: 1,
+        text: "Had a great time at Jughandle! Perfect location and our host was very responsive..."    
+      },
+      2: {
+        reviewerId: 12,
+        listingId: 14,
+        text: "A+ campsite! Reasonable privacy, good prices, and on-site campwood. Great location on..."    
+      },
+    }
   },
   ui: {
     loading: true/false
