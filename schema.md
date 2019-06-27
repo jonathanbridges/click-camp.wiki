@@ -22,7 +22,8 @@ updated_at | datetime | not null
 id | integer | not null, primary key
 host_id | integer | not null, indexed, foreign key
 location_id | integer | not null, indexed, foreign key
-name | string | not null, indexed, unique
+type | string | not null, indexed, unique
+name | string | not null
 description | textarea | not null
 cost | integer | not null
 
