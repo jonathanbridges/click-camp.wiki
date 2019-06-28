@@ -22,10 +22,12 @@ updated_at | datetime | not null
 id | integer | not null, primary key
 host_id | integer | not null, indexed, foreign key
 location_id | integer | not null, indexed, foreign key
-type | string | not null, indexed, unique
+type | string | not null, unique
 name | string | not null
 description | textarea | not null
 cost | integer | not null
+created_at | datetime | not null
+updated_at | datetime | not null
 
 * `host_id` references `users`
 * index on `host_id`
@@ -40,9 +42,18 @@ id | integer | not null, primary key
 listing_id | integer | not null, indexed, foreign key
 lat | float | not null
 long | float | not null
+created_at | datetime | not null
+updated_at | datetime | not null
 
 * `listing_id` references `listings`
 * index on `location_id`
+
+## `categories`
+| column name   | data type     |details|
+:--- |:---:|:---
+id | integer | not null, primary key
+listing_id | integer | not null, indexed, foreign key
+category | string | not null, indexed
 
 
 
