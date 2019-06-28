@@ -54,8 +54,11 @@ updated_at | datetime | not null
 id | integer | not null, primary key
 listing_id | integer | not null, indexed, foreign key
 category | string | not null, indexed
+created_at | datetime | not null
+updated_at | datetime | not null
 
-
+* `listing_id` references `listings`
+* index on `listing_id`
 
 ## `reservations`
 
