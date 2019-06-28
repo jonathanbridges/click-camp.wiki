@@ -44,6 +44,8 @@ long | float | not null
 * `listing_id` references `listings`
 * index on `location_id`
 
+
+
 ## `reservations`
 
 | column name   | data type     |details|
@@ -51,6 +53,7 @@ long | float | not null
 id | integer | not null, primary key
 camper_id | integer | not null, indexed, foreign key
 listing_id | integer | not null, indexed, foreign key
+confirmed? | boolean | not null, default false
 check_in | date | not null
 check_out | date | not null
 created_at | datetime | not null
