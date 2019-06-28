@@ -22,7 +22,6 @@ updated_at | datetime | not null
 id | integer | not null, primary key
 host_id | integer | not null, indexed, foreign key
 location_id | integer | not null, indexed, foreign key
-type | string | not null, unique
 name | string | not null
 description | textarea | not null
 cost | integer | not null
@@ -85,6 +84,7 @@ id | integer | not null, primary key
 reviewer_id | integer | not null, indexed, foreign key
 listing_id | integer | not null, indexed, foreign key
 text | textarea | not null
+recommends? | boolean | not null, default false
 
 * `reviewer_id` references `users`
 * index on `reviewer_id`
