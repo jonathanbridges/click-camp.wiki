@@ -16,7 +16,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
     + `SessionForm`
 + `/discover`
     + `Search`
-+ `/discover/:query
++ `/discover/:query` - Query Parameters include `type` and `location`
     + `Listings`
 + `/discover/:listingId`
     + `Listing`
