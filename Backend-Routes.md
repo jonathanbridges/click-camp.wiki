@@ -24,3 +24,6 @@
 ## `reviews`
 + `GET /api/reviews` - Returns all Reviews
 + `GET /api/reviews/:listing_id` - Returns all Reviews for a specific Listing
++ `POST /api/reviews/:listing_id` - Creates a Review for a specific Listing
++ `PATCH /api/reviews/:id` - Updates a Review
++ `DELETE /api/reviews/:id` - Deletes a Review
