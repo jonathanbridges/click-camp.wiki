@@ -1,4 +1,6 @@
-Welcome to the click-camp wiki!
+Welcome to the clickCamp wiki!
+
+* [clickCamp Live](https://github.com/jonathanbridges/click-camp/wiki/Home)
 
 # HipCamp Design Documents
 * [Database Schema](https://github.com/jonathanbridges/click-camp/wiki/Database-Schema)
