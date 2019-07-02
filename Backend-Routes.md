@@ -18,8 +18,8 @@
 ## `locations`
 + `GET /api/locations` - Returns all Locations (filtered by `lat` and `long`)
 
-## `categories`
-+ `GET /api/categories/:listing_id` - Returns all Categories for a specific Listing
+## `category_listings`
++ `GET /api/category_listings/:listing_id` - Returns all Categories for a specific Listing
 
 ## `reviews`
 + `GET /api/reviews` - Returns all Reviews
