@@ -50,14 +50,24 @@
     },
     categories: {
       1: {
-        id: 4,
-        listing_id: 2,
+        id: 1,
         category: "campsite"
       }
       2: {
-        id: 3,
-        listing_id: 2,
+        id: 2,
         category: "lodging"
+      }
+    },
+    category_listings: {
+      1: {
+        id: 1,
+        listing_id: 1,
+        category_id: 1
+      }
+      2: {
+        id: 2,
+        listing_id: 1,
+        category_id: 2
       }
     },
     reservations: {
