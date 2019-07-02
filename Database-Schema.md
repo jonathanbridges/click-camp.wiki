@@ -13,6 +13,10 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
+* `camper` has_many `reservations`
+* `host` has_many `listings`
+* `camper` has_many `reviews`
+
 ## `listings`
 
 | column name   | data type     |details|
@@ -32,6 +36,12 @@
 * index on `location_id`
 * index on `name, unique: true`
 
+* `listing` has_one `host`
+* `listing` has_many `locations`
+* `listing` has_many `reservations`
+* `listing` has_many `categories` through `category_listing`
+* `listing` has_many `reviews`
+
 ## `locations`
 | column name   | data type     |details|
 :--- |:---:|:---
@@ -43,7 +53,9 @@
 `updated_at` | datetime | not null
 
 * `listing_id` references `listings`
-* index on `location_id`
+* index on `listing_id`
+
+* `location` belongs_to `listing`
 
 ## `categories`
 | column name   | data type     |details|
@@ -52,6 +64,8 @@
 `category` | string | not null, indexed
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
+
+* `category` belongs_to `listing` through `category_listings`
 
 ## `category_listings`
 | column name   | data type     |details|
@@ -65,6 +79,9 @@
 * index on `category_id`
 * `listing_id` references `listings`
 * index on `listing_id`
+
+* `category_listing` has_one `category`
+* `category_listing` has_one `listing`
 
 ## `reservations`
 
@@ -84,6 +101,9 @@
 * `listing_id` references `listings`
 * index on `listing_id`
 
+* `reservation` belongs_to `camper`
+* `reservation` belongs_to `listing`
+
 ## `reviews`
 | column name   | data type     |details|
 :--- |:---:|:---
@@ -97,3 +117,6 @@
 * index on `reviewer_id`
 * `listing_id` references `listings`
 * index on `listing_id`
+
+* `review` belongs_to `user`
+* `review` belongs_to `listing`
