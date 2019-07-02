@@ -2,7 +2,7 @@ Welcome to the clickCamp wiki!
 
 * [clickCamp Live](https://github.com/jonathanbridges/click-camp/wiki/Home)
 
-# HipCamp Design Documents
+# clickCamp Design Documents
 * [Database Schema](https://github.com/jonathanbridges/click-camp/wiki/Database-Schema)
 * [Sample State](https://github.com/jonathanbridges/click-camp/wiki/Sample-State)
 * [Frontend Routes](https://github.com/jonathanbridges/click-camp/wiki/Frontend-Routes)
