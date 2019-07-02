@@ -49,11 +49,20 @@
 | column name   | data type     |details|
 :--- |:---:|:---
 `id` | integer | not null, primary key
-`listing_id` | integer | not null, indexed, foreign key
 `category` | string | not null, indexed
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
+## `category_listings`
+| column name   | data type     |details|
+:--- |:---:|:---
+`category_id` | integer | not null, indexed, foreign key
+`listing_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+* `category_id` references `categories`
+* index on `category_id`
 * `listing_id` references `listings`
 * index on `listing_id`
 
