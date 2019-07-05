@@ -25,7 +25,7 @@
 `host_id` | integer | not null, indexed, foreign key
 `location_id` | integer | not null, indexed, foreign key
 `name` | string | not null
-`description` | textarea | not null
+`description` | text | not null
 `cost` | integer | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
