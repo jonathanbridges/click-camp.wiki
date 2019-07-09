@@ -1,6 +1,6 @@
 Welcome to the clickCamp wiki!
 
-* [clickCamp Live](https://github.com/jonathanbridges/click-camp/wiki/Home)
+* [clickCamp Live](https://click-camp.herokuapp.com/#/)
 
 # clickCamp Design Documents
 * [Database Schema](https://github.com/jonathanbridges/click-camp/wiki/Database-Schema)
